@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Compute-optimal training requires scaling model size and training tokens at different rates, specifically favoring heavily undertrained larger models.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A suggests that optimal allocation means training very large models on relatively modest amounts of data, scaling model size faster than token count. In contrast, Paper B finds that model size and the number of training tokens should be scaled equally, demonstrating that previous large models were significantly undertrained and that balanced scaling yields superior downstream performance."
+}

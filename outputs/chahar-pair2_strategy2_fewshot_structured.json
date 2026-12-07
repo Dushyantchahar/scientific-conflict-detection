@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Large language models display true emergent abilities that are unpredictable by extrapolating performance from smaller models.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A claims that emergence is a fundamental, unpredictable property of scaling models where capabilities appear suddenly in larger models. Paper B argues that this apparent emergence is an artifact of researcher choice regarding nonlinear or discontinuous evaluation metrics, and that linear metrics reveal smooth, predictable scaling laws. Thus, the disagreement arises from differing interpretations and definitions of metric sensitivity versus fundamental model behavior."
+}

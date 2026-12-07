@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that large language models possess unpredictable, emergent abilities that appear suddenly at larger scales, whereas Paper B claims these emergent abilities are a mirage caused by the choice of nonlinear or discontinuous metrics rather than a fundamental property of scaling.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A argues that emergent abilities are genuine, qualitative shifts in capability that cannot be predicted by looking at smaller models. In contrast, Paper B demonstrates that such emergence is an artifact of metric selection, showing that continuous metrics reveal smooth and predictable performance scaling. Therefore, the two papers reach opposing conclusions regarding the existence and nature of emergence in large models."
+}

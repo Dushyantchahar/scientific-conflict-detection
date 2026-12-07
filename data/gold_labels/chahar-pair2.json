@@ -1,0 +1,21 @@
+{
+  "pair_id": "chahar-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Large language models exhibit sudden, unpredictable phase transitions in task performance ('emergent abilities') when scaled past certain compute thresholds.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 2, Section 3 & Figure 2: Shows near-random accuracy on BIG-Bench tasks (such as multi-step arithmetic and MMLU) below a scale threshold, followed by sharp accuracy jumps.",
+  "evidence_b": "Section 2, Section 3 (Figure 2, Figure 3): Shows that replacing discontinuous metrics (exact-match/multiple-choice accuracy) with continuous metrics (token edit distance, Brier score) turns sharp jumps into smooth, predictable scaling curves.",
+  "explanation": "Wei et al. (2022) report that scaling language models triggers abrupt, unpredictable capability jumps absent in smaller models. Schaeffer et al. (2023) show this apparent discontinuity is a methodological artifact caused by nonlinear evaluation metrics rather than a fundamental shift in model behavior."
+}

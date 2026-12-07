@@ -1,0 +1,21 @@
+{
+  "pair_id": "chahar-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1902.10186"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1908.04626"
+  },
+  "conflicting_claim": "Learned attention weights in neural NLP models provide faithful explanations for model predictions.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 3, Section 4 (Figure 2, Table 2): Demonstrates weak correlation between attention weights and gradient-based feature importance, and constructs adversarial attention distributions that yield unchanged predictions.",
+  "evidence_b": "Section 3, Section 4 (Table 1, Figure 3): Shows that adversarial attention distributions fail when constrained to be produced by a consistently trained model, and uniform attention degrades performance on diagnostic tasks.",
+  "explanation": "Jain and Wallace (2019) argue that attention weights do not faithfully explain predictions because radically different attention distributions can produce identical outputs. Wiegreffe and Pinter (2019) refute this by showing that detaching attention weights from model parameters breaks model consistency, whereas end-to-end diagnostics confirm attention's explanatory utility."
+}

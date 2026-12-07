@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether attention weights can serve as meaningful explanations for model predictions.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A concludes that attention weights do not provide meaningful explanations because they often correlate poorly with gradient-based feature importance and different distributions yield identical outputs. Paper B challenges these assumptions, arguing that the negative conclusion depends heavily on definitions and experimental design. By proposing alternative tests and evaluation protocols, Paper B demonstrates that attention can indeed be used to reliably interpret model decisions."
+}

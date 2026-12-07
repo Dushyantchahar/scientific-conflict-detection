@@ -1,0 +1,21 @@
+{
+  "pair_id": "chahar-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van den Driessche, Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. Rae, Oriol Vinyals, Laurent Sifre",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556"
+  },
+  "conflicting_claim": "For a fixed compute budget, model parameter size should scale substantially faster than training dataset size.",
+  "conflict_type": "outdated_information",
+  "evidence_a": "Section 1 & Section 5 (Figure 1, Figure 13): Concludes that optimal allocation scales model size as N proportional to C^0.73 and dataset size as D proportional to C^0.27.",
+  "evidence_b": "Section 1, Section 3 & Table 1: Demonstrates across 400+ runs that parameters and training tokens should scale in equal proportions (N proportional to C^0.50, D proportional to C^0.50), finding previous models undertrained.",
+  "explanation": "Kaplan et al. (2020) argued that compute-optimal training favors scaling model parameters roughly three times faster than training tokens. Hoffmann et al. (2022) overturned this rule by adjusting learning rate schedules to match token budgets, showing that model size and training data must scale equally."
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that optimal compute allocation requires training very large models on a relatively modest amount of data, whereas Paper B claims that model size and the number of training tokens should be scaled equally for compute-optimal training.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A concludes through empirical scaling laws that larger models are so sample-efficient that the training data size should remain modest relative to model size. In contrast, Paper B finds that current models are undertrained and that model size and training tokens must be scaled in equal proportion under a given compute budget, a result demonstrated by the superior performance of their Chinchilla model."
+}
